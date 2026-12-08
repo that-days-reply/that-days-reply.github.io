@@ -1,6 +1,6 @@
 /* ──────────────────────────────────────────────
    그날의 답장 · EROUN 04
-   12월 밤, 서간(書簡) 감성 — dark room, warm paper
+   밤의 서간(書簡) 감성 — dark room, warm paper
    ────────────────────────────────────────────── */
 
 :root{
@@ -102,8 +102,8 @@ main{position:relative;z-index:1;min-height:calc(100vh - 240px)}
   content:"";position:absolute;left:2%;right:2%;bottom:.07em;height:1px;
   background:linear-gradient(90deg,transparent,rgba(201,169,120,.7),transparent);
 }
-.subtitle{font-family:var(--serif);font-size:clamp(15px,2vw,19px);color:#d9cbb4;margin:0 0 18px;line-height:1.6}
-.desc{color:var(--ink-dim);font-size:14.5px;max-width:44ch;margin:0 0 30px;line-height:1.85}
+.subtitle{font-family:var(--serif);font-size:clamp(15px,2vw,19px);color:#d9cbb4;margin:0 0 18px;line-height:1.6;word-break:keep-all}
+.desc{color:var(--ink-dim);font-size:14.5px;max-width:44ch;margin:0 0 30px;line-height:1.85;word-break:keep-all}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
 .btn{
   display:inline-flex;align-items:center;gap:8px;white-space:nowrap;

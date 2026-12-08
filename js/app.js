@@ -574,7 +574,7 @@
       if (f && f.letters[concern]) { renderLetter(f, concern, false); return; }
     }
     showView('landing');
-    document.title = '그날의 답장 — 2026년 겨울, 역사 속 한 사람이 내게 답장을 보냅니다';
+    document.title = '그날의 답장 — 지금의 나에게, 역사 속 한 사람이 답장을 보냅니다';
   }
 
   window.addEventListener('hashchange', route);

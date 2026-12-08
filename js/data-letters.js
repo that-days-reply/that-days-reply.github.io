@@ -37,8 +37,8 @@ const CONCERNS = {
 /* 각 선택지: concern(고민 축 가중치), trait(인물 성향 가중치) */
 const QUESTIONS = [
   {
-    scene: '올해를 돌아보면',
-    title: '올해, 가장 지쳤던 순간은 언제였나요?',
+    scene: '요즘을 돌아보면',
+    title: '요즘, 가장 지쳤던 순간은 언제였나요?',
     options: [
       { text: '아무리 해도 일이 끝나지 않던 밤', concern: 'burnout', trait: { hand: 1, ground: 1 } },
       { text: '여럿이 웃는데 나만 혼자였던 자리', concern: 'lonely', trait: { heart: 1, water: 1 } },
@@ -58,8 +58,8 @@ const QUESTIONS = [
     ],
   },
   {
-    scene: '내년을 그린다면',
-    title: '내년에 가장 바라는 것은 무엇인가요?',
+    scene: '앞으로를 그린다면',
+    title: '앞으로 가장 바라는 것은 무엇인가요?',
     options: [
       { text: '아무것도 하지 않는 며칠', concern: 'burnout', trait: { water: 1 } },
       { text: '다시 시작할 수 있는 용기', concern: 'failure', trait: { fire: 1 } },
