@@ -52,9 +52,12 @@ that-days-reply/
 - 저장소: `that-days-reply/that-days-reply.github.io` (main 브랜치 → GitHub Pages)
 - 서빙 파일: `index.html` · `sources.html` · `css/` · `js/` · `assets/` · `sitemap.xml` · `robots.txt` · `SOURCES.md` · `README.md` · `.nojekyll`
   (`preview/` · `preview-live/` · `tools/` · `research/`는 배포에서 제외)
+- 링크 미리보기: `assets/og-cover.png`(1200×630 PNG)를 `index.html`·`sources.html`의 `og:image`·`twitter:image`로 연결
+  (카톡·X·슬랙 등에서 제목·설명과 함께 카드가 뜹니다).
+- 사계절 상시 문구: 제목·설명·히어로·퀴즈 문항에 연도·계절·연말 표현을 두지 않아 1년 365일 같은 화면이 뜹니다.
 - 2026-12-08 라이브 검증 결과: 모바일 412px·데스크탑 1440px 렌더링 정상, 고민 매칭 5문항 → 편지(정약용·번아웃),
-  아카이브 32명 직접 선택(이순신 → 편지), 1080×1920 PNG 카드 생성, 콘솔·페이지·네트워크 에러 0건.
-  스크린샷은 `preview-live/`에 있습니다.
+  아카이브 32명 직접 선택(이순신 → 편지), 1080×1920 PNG 카드 생성, og:image 응답 200 · 1200×630,
+  콘솔·페이지·네트워크 에러 0건. 스크린샷은 `preview-live/`에 있습니다.
 
 ## 로컬 실행
 
