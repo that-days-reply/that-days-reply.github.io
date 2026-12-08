@@ -38,10 +38,22 @@ that-days-reply/
 ├── tools/
 │   ├── verify.py            # Playwright 로컬 검증 (플로우·PNG·콘솔 에러)
 │   └── calibrate.py         # 1,280개 답변 조합 시뮬레이션으로 매칭 분포 보정
-├── preview/                 # 검증 스크린샷
+├── preview/                 # 로컬 검증 스크린샷
+├── preview-live/            # 라이브 검증 스크린샷 (live-landing.png 등)
+├── sitemap.xml · robots.txt # https://that-days-reply.github.io/ 기준
 ├── SOURCES.md               # 사료 검증 기록 (32명 대조표)
 └── README.md
 ```
+
+## 라이브
+
+- 주소: <https://that-days-reply.github.io/>
+- 저장소: `that-days-reply/that-days-reply.github.io` (main 브랜치 → GitHub Pages)
+- 서빙 파일: `index.html` · `sources.html` · `css/` · `js/` · `sitemap.xml` · `robots.txt` · `SOURCES.md` · `README.md` · `.nojekyll`
+  (`preview/` · `preview-live/` · `tools/` · `research/`는 배포에서 제외)
+- 2026-12-08 라이브 검증 결과: 모바일 412px·데스크탑 1440px 렌더링 정상, 고민 매칭 5문항 → 편지(정약용·번아웃),
+  아카이브 32명 직접 선택(이순신 → 편지), 1080×1920 PNG 카드 생성, 콘솔·페이지·네트워크 에러 0건.
+  스크린샷은 `preview-live/`에 있습니다.
 
 ## 로컬 실행
 
