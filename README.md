@@ -1,7 +1,7 @@
 # 그날의 답장 — 그날의 답장 (EROUN · 04)
 
 > 지금의 나에게, 역사 속 한 사람이 답장을 보냅니다.
-> 이로운사무소(EROUN)의 사계절 상시 공익 웹앱. 무료 · 로그인 없음 · 광고 없음.
+> 이로운연구소(EROUN)의 사계절 상시 공익 웹앱. 무료 · 로그인 없음 · 광고 없음.
 
 ## 무엇을 하는 앱인가
 
@@ -93,6 +93,6 @@ python3 tools/calibrate.py  # 매칭 분포 재보정 (필요할 때만)
 
 ## 브랜드
 
-- Made by EROUN · 이로운사무소
+- Made by EROUN · 이로운연구소
 - Instagram [@eroun_office](https://www.instagram.com/eroun_office/) · eroun.office.official@gmail.com
 - 푸터에 사료 출처와 “편지는 재구성” 안내를 고정 표기
